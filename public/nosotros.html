@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Nosotros</title>
+</head>
+<body>
+    <div class="header-top hidden md:block">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="flex space-x-4">
+                    <div class="flex items-center">
+                        <span>+56 (65) 253 8000</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span>rrpp@municipalidadcastro.cl</span>
+                    </div>
+                </div>
+                <div class="flex space-x-4"></div>
+                    <a href="https://www.facebook.com/IlustreMunicipalidaddeCastro/" class="hover:text-blue-200">facebook</a>
+                    <a href="https://www.instagram.com/ilustremunicipalidaddecastro/" class="hover:text-blue-200">instagram</a>
+            </div>
+        </div>
+    </div>
+
+    <!--main HEADER-->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+
+                <!--logo-->
+                <a href="#Inicio">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-red-500 flex items-center justify-center mr-3">
+                            <img src="./assets/img/escudo.png" alt="logo">
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold text-gray-800">Municipalidad de</h1>
+                            <h2 class="text-xl font-bold text-red-500">Castro</h2>
+                        </div>
+                    </div>
+                </a>
+
+                <!--Menu desktop-->
+                <nav class="hidden md:flex space-x-6">
+                    <div>
+                        <a href="#Inicio" class="nav-link text-gray-700 font-medium hover:text-red-500">Inicio</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="./nosotros.html" class="nav-link text-gray-700 font-medium hover:text-red-500">Nosotros</a>
+                        <div class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40">
+                            <a href="#Alcalde" class="block px-4 py-2 hover:bg-blue-50">Alcalde</a>
+                            <a href="#Concejo" class="block px-4 py-2 hover:bg-blue-50">Concejo Municipal</a>
+                            <a href="#Organigrama" class="block px-4 py-2 hover:bg-blue-50">Organigrama</a>
+                            <a href="#Historia" class="block px-4 py-2 hover:bg-blue-50">Historia</a>
+                        </div>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Direcciones" class="nav-link text-gray-700 font-medium hover:text-red-500">Direcciones</a>
+                        <div class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40">
+                            <a href="#Secplac" class="block px-4 py-2 hover:bg-blue-50">SECPLAC</a>
+                            <a href="#Educacion" class="block px-4 py-2 hover:bg-blue-50">Educación</a>
+                            <a href="#Salud" class="block px-4 py-2 hover:bg-blue-50">Salud</a>
+                            <a href="#Obras" class="block px-4 py-2 hover:bg-blue-50">Obras</a>
+                            <a href="#Social" class="block px-4 py-2 hover:bg-blue-50">Social</a>
+                        </div>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Noticias" class="nav-link text-gray-700 font-medium hover:text-red-500">Noticias</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Transparencia" class="nav-link text-gray-700 font-medium hover:text-red-500">Transparencia</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Servicios" class="nav-link text-gray-700 font-medium hover:text-red-500">Servicios</a>
+                        <div class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40">
+                            <a href="#PermisosC" class="block px-4 py-2 hover:bg-blue-50">Permisos de Circulación</a>
+                            <a href="#Pago" class="block px-4 py-2 hover:bg-blue-50">Pago de Patentes</a>
+                            <a href="#Certificados" class="block px-4 py-2 hover:bg-blue-50">Certificados</a>
+                            <a href="#PermisosE" class="block px-4 py-2 hover:bg-blue-50">Permisos de Edificación</a>
+                        </div>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Contacto" class="nav-link text-gray-700 font-medium hover:text-red-500">Contacto</a>
+                    </div>
+                </nav>
+
+                <!--boton Hamburguesa-->
+                <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!--menu Movil-->
+            <nav id="mobile-menu" class="mobile-menu hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#Inicio" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Inicio</a>
+                    <a href="#Municipio" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Municipio</a>
+                    <a href="#Direcciones" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Direcciones</a>
+                    <a href="#Noticias" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Noticias</a>
+                    <a href="#Transparencia" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Transparencia</a>
+                    <a href="#Servicios" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Servicios</a>
+                    <a href="#Contacto" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Contacto</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poetsen+One&display=swap" rel="stylesheet">
+    <title>Inicio - Municipalidad de Castro</title>
+</head>
+<body class="bg-gray-50">
+    <!--top header-->
+    <div class="header-top hidden md:block">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="flex space-x-4">
+                    <div class="flex items-center">
+                        <span>+56 (65) 253 8000</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span>rrpp@municipalidadcastro.cl</span>
+                    </div>
+                </div>
+                <div class="flex space-x-4"></div>
+                    <a href="https://www.facebook.com/IlustreMunicipalidaddeCastro/" class="hover:text-blue-200">facebook</a>
+                    <a href="https://www.instagram.com/ilustremunicipalidaddecastro/" class="hover:text-blue-200">instagram</a>
+            </div>
+        </div>
+    </div>
+
+    <!--main HEADER-->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!--logo-->
+                <a href="./index.html">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-red-500 flex items-center justify-center mr-3">
+                            <img src="./assets/img/escudo.png" alt="logo" class="w-10 h-10 object-contain">
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold text-gray-800">Municipalidad de</h1>
+                            <h2 class="text-xl font-bold text-red-500">Castro</h2>
+                        </div>
+                    </div>
+                </a>
+
+                <!--Menu desktop-->
+                <nav class="hidden md:flex space-x-6">
+                    <div>
+                        <a href="#Inicio" class="nav-link text-gray-700 font-medium hover:text-red-500">Inicio</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="./nosotros.html" class="nav-link text-gray-700 font-medium hover:text-red-500">Nosotros</a>
+                        <div class="dropdown-menu absolute hidden bg-white shadow-lg rounded-md mt-2 py-2 w-40">
+                            <a href="#Alcalde" class="block px-4 py-2 hover:bg-blue-50">Alcalde</a>
+                            <a href="#Concejo" class="block px-4 py-2 hover:bg-blue-50">Concejo Municipal</a>
+                            <a href="#Organigrama" class="block px-4 py-2 hover:bg-blue-50">Organigrama</a>
+                            <a href="#Historia" class="block px-4 py-2 hover:bg-blue-50">Historia</a>
+                        </div>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Noticias" class="nav-link text-gray-700 font-medium hover:text-red-500">Noticias</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Transparencia" class="nav-link text-gray-700 font-medium hover:text-red-500">Transparencia</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Servicios" class="nav-link text-gray-700 font-medium hover:text-red-500">Servicios</a>
+                    </div>
+                    <div class="dropdown relative">
+                        <a href="#Contacto" class="nav-link text-gray-700 font-medium hover:text-red-500">Contacto</a>
+                    </div>
+                </nav>
+
+                <!--boton Hamburguesa-->
+                <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!--menu Movil-->
+            <nav id="mobile-menu" class="mobile-menu hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#Inicio" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Inicio</a>
+                    <a href="#Municipio" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Nosotros</a>
+                    <a href="#Noticias" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Noticias</a>
+                    <a href="#Transparencia" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Transparencia</a>
+                    <a href="#Servicios" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Servicios</a>
+                    <a href="#Contacto" class="text-gray-700 font-medium hover:text-red-500 py-2 px-4 rounded-lg hover:bg-blue-50 transition duration-300">Contacto</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!--hero slider-->
+    <section class="relative">
+        <img src="./assets/img/Castro.png" alt="Castro Chiloé" class="w-full object-cover">
+            <div class="absolute inset-0 z-10 flex items-center justify-center">
+                <div class="text-center max-w-2xl text-white">
+                    <h2 class="text-4xl font-bold mb-4">Bienvenido a Castro</h2>
+                    <p class="text-xl mb-6">Descubre la belleza y cultura de nuestra comuna</p>
+                    <a href="#Historia" class="bg-red-500 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center">Conoce más</a>
+                </div>
+            </div>
+    </section>
+    
+    <!--Quick Access section-->
+    <section class="py-8 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="" class="bg-white rounded-lg shadow-m p-4 flex flex-col items-center justify-center text-center hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-full bg-red-500 bg-opacity-10 flex items-center justify-center mb-3">
+                        <i class="text-xl"></i>
+                    </div>
+                    <span class="font-medium text-gray-700">Pagar Online</span>
+                </a>
+                <a href="" class="bg-white rounded-lg shadow-m p-4 flex flex-col items-center justify-center text-center hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-full bg-red-500 bg-opacity-10 flex items-center justify-center mb-3">
+                        <i class="text-xl"></i>
+                    </div>
+                    <span class="font-medium text-gray-700">Actividades</span>
+                </a>
+                <a href="" class="bg-white rounded-lg shadow-m p-4 flex flex-col items-center justify-center text-center hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-full bg-red-500 bg-opacity-10 flex items-center justify-center mb-3">
+                        <i class="text-xl"></i>
+                    </div>
+                    <span class="font-medium text-gray-700">Noticias</span>
+                </a>
+                <a href="" class="bg-white rounded-lg shadow-m p-4 flex flex-col items-center justify-center text-center hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-full bg-red-500 bg-opacity-10 flex items-center justify-center mb-3">
+                        <i class="text-xl"></i>
+                    </div>
+                    <span class="font-medium text-gray-700">Trámites</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!--main content-->
+    <main class="container mx-auto px-4 py-8">
+        <!--Noticias Destacadas-->
+        <section class="mb-12">
+            <h2 class="text-4xl text-center font-bold text-gray-800 mb-6 border-b-2 border-gray-800 pb-2">Noticias Destacadas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="./assets/img/noticia1.jpeg" alt="Noticia1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-red-500 font-semibold">09 De Septiembre, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Anuncian Inedito Proyecto de borde Costero para Ten Ten</h3>
+                        <p class="text-gray-600">Más de mil metros tendrá un novedoso proyecto que protegerá el sector de Ten Ten y dará un nuevo impulso...</p>
+                        <a href="" class="inline-block mt-4 text-red-500 font-medium hover:underline">Leer Más</a>
+                    </div>
+                </div>
+
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="./assets/img/noticia2.jpeg" alt="Noticia2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-red-500 font-semibold">08 De Septiembre, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Castro: Con masiva capacitación reconocen a las guardadoras de semillas</h3>
+                        <p class="text-gray-600">En el marco del Día de la Mujer Indígena, la Dirección de Desarrollo Comunitario de la Ilustre Municipalidad...</p>
+                        <a href="" class="inline-block mt-4 text-red-500 font-medium hover:underline">Leer Más</a>
+                    </div>
+                </div>
+
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="./assets/img/noticia3.jpeg" alt="Noticia3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-red-500 font-semibold">02 De Septiembre, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Jefas de hogar se capacitan con expertos en materiales de construcción</h3>
+                        <p class="text-gray-600">El Programa Jefas de Hogar de la Municipalidad de Castro busca entregar mayores herramientas a las...</p>
+                        <a href="" class="inline-block mt-4 text-red-500 font-medium hover:underline">Leer Más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <div class="text-center mt-4">
+                <a href="./noticias.html" class="bg-red-500 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center justify-center">
+                    Más Noticias
+                </a>
+            </div>
+        </section>
+
+        <!--Servicios Municipales-->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-primary pb-2">Servicios Municipales</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="service-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="w-14 h-14 rounded-full bg-red-500 flex items-center justify-center mb-4">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Permisos y Licencias</h3>
+                    <p class="text-gray-600">Tramita tus permisos de construcción, licencias Comerciales y más</p>
+                    <a href="" class="text-red-500 inline-block mt-4 text-primary font-medium hover:underline">Más Información</a>
+                </div>
+            </div>
+        </section>
+
+        <!--Información-->
+        <section class="bg-blue-50 rounded-lg p-8 mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Transparencia Municipal</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="" class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center text-center hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Documentos Publicos</h3>
+                    <p class="text-gray-600">Accede a los documentos públicos de la municipalidad.</p>
+                </a>
+
+                <a href="" class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center text-center hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Documentos Publicos</h3>
+                    <p class="text-gray-600">Accede a los documentos públicos de la municipalidad.</p>
+                </a>
+
+                <a href="" class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center text-center hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Documentos Publicos</h3>
+                    <p class="text-gray-600">Accede a los documentos públicos de la municipalidad.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!--footer-->
+        <footer class="bg-green-600 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <a href="#Inicio"><img src="./assets/img/Blanco.png" alt="Municipalidad"></a>
+                    <p class="text-gray-300 mb-4">Trabajando por el desarrollo y bienestar de nuestra comunidad.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Enlaces rápidos</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Inicio</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Municipio</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Direcciones</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Noticias</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Transparencia</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Servicios</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Servicios</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Permisos y Licencias</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Pago de Impuestos</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Atención Ciudadana</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Programas Sociales</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contacto</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-gray-300"></i>
+                            <span class="text-gray-300">Plaza de Armas S/N, Castro, Chiloé</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-3 text-gray-300"></i>
+                            <span class="text-gray-300">+56 65 263 2000</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-3 text-gray-300"></i>
+                            <span class="text-gray-300">contacto@castrochiloe.cl</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-clock mt-1 mr-3 text-gray-300"></i>
+                            <span class="text-gray-300">Lunes a Viernes: 8:30 - 14:00 hrs</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-6 text-center text-white-50">
+                <p>&copy; 2025 Municipalidad de Castro Chiloé - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
