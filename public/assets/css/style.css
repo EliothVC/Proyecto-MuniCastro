@@ -1,55 +1,8 @@
-body {
-    font-family: 'montserrat', sans-serif;
-    margin: 0;
-    padding: 0;
+* {
+    font-family: 'Montserrat', sans-serif;
     box-sizing: border-box;
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
 }
 
-.nav-link {
-    position: relative;
-}
-
-.nav-link::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    bottom: -4px;
-    left: 0;
-    background-color: #3b82f6;
-    transition: width 0.3s ease;
-}
-
-.nav-link:hover::after {
-    width: 100%;
-}
-
-.service-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
-}
-
-.news-card {
-    transition: all 0.3s ease;
-}
-
-.news-card:hover {
-    transform: translateY(-3px);
-}
-
-.mobile-menu {
-    transition: all 0,3s ease-in-out;
-}
-
-.header-top {
-    background-color: #1e40af;
-    color: white;
-    padding: 8px 0;
-    font-size: 14px
-}
-
-.dropdown:hover .dropdown-menu {
-    display: block;
-}
+transition duration-300 hover:shadow-lg transform hover:-translate-y-1.5
